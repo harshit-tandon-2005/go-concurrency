@@ -1,6 +1,7 @@
 # Practical Go concurrency study plan (step-by-step)
 
-Nice — below is a focused, hands-on study plan you can follow one session at a time. Each session has: **goal**, **sample problem(s)**, **expected techniques to practice**, **hints**, and **optional stretch**. Aim for ~1–3 hours per session depending on depth. Start from basics → real-world patterns → robustness (cancellation, timeouts, leaks) → debugging & performance.
+Hands-on study plan to understand go-concurrency.
+Each session has: **goal**, **sample problem(s)**, **expected techniques to practice**, **hints**, and **optional stretch**. Aim for ~1–3 hours per session depending on depth. Start from basics → real-world patterns → robustness (cancellation, timeouts, leaks) → debugging & performance.
 
 ---
 
