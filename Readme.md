@@ -3,6 +3,19 @@
 Hands-on study plan to understand go-concurrency.
 Each session has: **goal**, **sample problem(s)**, **expected techniques to practice**, **hints**, and **optional stretch**. Aim for ~1–3 hours per session depending on depth. Start from basics → real-world patterns → robustness (cancellation, timeouts, leaks) → debugging & performance.
 
+Use the command to run go file using arguments: 
+
+`go run path/to/file/main.go arg1 arg2`
+
+---
+
+## Week 0 — Foundation for Go Concurrency
+
+### Session 1 — Follow the tutorial https://dev.to/souvikinator/understanding-goroutines-and-channels-in-golang-with-intuitive-visuals-16gj
+### Session 2 — Follow the tutorial https://dev.to/souvikinator/generator-concurrency-pattern-in-go-a-comprehensive-guide-6om
+### Session 3 — Follow the tutorial https://dev.to/souvikinator/pipeline-concurrency-pattern-in-go-a-comprehensive-visual-guide-2j0l
+### Session 4 — Follow the tutorial https://dev.to/souvikinator/fan-in-fan-out-concurrency-pattern-in-go-a-comprehensive-guide-3k06
+
 ---
 
 ## Week 1 — fundamentals (sessions 1–5)
@@ -13,7 +26,8 @@ Each session has: **goal**, **sample problem(s)**, **expected techniques to prac
 
 * Techniques: `go`, `sync.WaitGroup`.
 * Hint: use `WaitGroup.Add` before launching.
-  **Problem 1.2:** Implement a pipeline: generator → square → printer. Use channels for each stage. Close channels correctly.
+
+**Problem 1.2:** Implement a pipeline: generator → square → printer. Use channels for each stage. Close channels correctly.
 * Techniques: unbuffered/buffered channel, `close`.
 
 **Stretch:** Modify pipeline to use buffered channels and measure throughput.
